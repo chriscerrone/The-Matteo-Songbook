@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+
+<pattrstorage name = "u458018884">
+	<slot number = "1">
+		<pattr name = "click_track_gain[1]" value = "95" />
+		<pattr name = "gain~[1]" value = "365" />
+		<pattr name = "gain~[2]" value = "365" />
+		<pattr name = "gain~[3]" value = "365" />
+		<pattr name = "gain~[5]" value = "365" />
+		<pattr name = "gain~[6]" value = "365" />
+		<pattr name = "gain~[8]" value = "365" />
+		<pattr name = "js" value = "" />
+		<pattr name = "number[1]" value = "365" />
+		<pattr name = "number[2]" value = "365" />
+		<pattr name = "number[3]" value = "365" />
+		<pattr name = "number[4]" value = "365" />
+		<pattr name = "number[56]" value = "0" />
+		<pattr name = "umenu" value = "0" />
+		<patcher name = "sample-players">
+			<patcher name = "cc_sample_player[4]">
+				<patcher name = "sample-player">
+					<pattr name = "gain~" value = "365" />
+					<pattr name = "gain~[1]" value = "365" />
+					<pattr name = "number" value = "365" />
+				</patcher>
+			</patcher>
+			<patcher name = "cc_sample_player[3]">
+				<patcher name = "sample-player">
+					<pattr name = "gain~" value = "365" />
+					<pattr name = "gain~[1]" value = "365" />
+					<pattr name = "number" value = "365" />
+				</patcher>
+			</patcher>
+			<patcher name = "cc_sample_player[2]">
+				<patcher name = "sample-player">
+					<pattr name = "gain~" value = "365" />
+					<pattr name = "gain~[1]" value = "365" />
+					<pattr name = "number" value = "365" />
+				</patcher>
+			</patcher>
+			<patcher name = "cc_sample_player[1]">
+				<patcher name = "sample-player">
+					<pattr name = "gain~" value = "365" />
+					<pattr name = "gain~[1]" value = "365" />
+					<pattr name = "number" value = "365" />
+				</patcher>
+			</patcher>
+			<patcher name = "cc_sample_player">
+				<patcher name = "sample-player">
+					<pattr name = "gain~" value = "365" />
+					<pattr name = "gain~[1]" value = "365" />
+					<pattr name = "number" value = "365" />
+				</patcher>
+			</patcher>
+		</patcher>
+	</slot>
+</pattrstorage>
+

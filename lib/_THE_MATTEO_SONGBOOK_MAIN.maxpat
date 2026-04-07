@@ -827,7 +827,6 @@
                             {
                                 "box": {
                                     "id": "obj-171",
-                                    "int": 1,
                                     "maxclass": "gswitch2",
                                     "numinlets": 2,
                                     "numoutlets": 2,
@@ -4594,7 +4593,6 @@
                         "rect": [ 1221.0, 687.0, 316.0, 222.0 ],
                         "toolbarvisible": 0,
                         "boxanimatetime": 0,
-                        "visible": 1,
                         "boxes": [
                             {
                                 "box": {
@@ -13664,6 +13662,14 @@
             "obj-65": [ "umenu[1]", "umenu[1]", 0 ],
             "obj-83": [ "button[1]", "button[1]", 0 ],
             "obj-99": [ "button[15]", "button[12]", 0 ],
+            "parameterbanks": {
+                "0": {
+                    "index": 0,
+                    "name": "",
+                    "parameters": [ "-", "-", "-", "-", "-", "-", "-", "-" ],
+                    "buttons": [ "-", "-", "-", "-", "-", "-", "-", "-" ]
+                }
+            },
             "inherited_shortname": 1
         },
         "autosave": 0
